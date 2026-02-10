@@ -65,6 +65,7 @@
 			);
 			name = "AI Prompt iOS";
 			packageProductDependencies = (
+				5891C0202F3B0001000F7669 /* OneSignalFramework */,
 			);
 			productName = "AI Prompt iOS";
 			productReference = 5891C0042F3AFB76000F7669 /* AI Prompt iOS.app */;
@@ -98,6 +99,9 @@
 			productRefGroup = 5891C0052F3AFB76000F7669 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
+			packageReferences = (
+				5891C0212F3B0001000F7669 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */,
+			);
 			targets = (
 				5891C0032F3AFB76000F7669 /* AI Prompt iOS */,
 			);
@@ -351,6 +355,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5891C0212F3B0001000F7669 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OneSignal/OneSignal-iOS-SDK";
+			requirement = {
+				kind = exactVersion;
+				version = 5.2.14;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5891C0202F3B0001000F7669 /* OneSignalFramework */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5891C0212F3B0001000F7669 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalFramework;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5891BFFC2F3AFB76000F7669 /* Project object */;
 }
